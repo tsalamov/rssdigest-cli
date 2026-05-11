@@ -1,0 +1,9 @@
+[project]
+name = "rssdigest-cli"
+version = "0.1.0"
+description = "Offline RSS digest builder with SQLite deduplication"
+authors = [{ name = "M. Ellis" }]
+requires-python = ">=3.11"
+
+[project.scripts]
+rssdigest = "rssdigest.cli:main"
